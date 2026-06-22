@@ -1,0 +1,125 @@
+2024-06-24 18:08:06,499 p=3444395 u=upszot n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2024-06-24 18:08:06,598 p=3444395 u=upszot n=ansible | PLAY [all] **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:06,609 p=3444395 u=upszot n=ansible | TASK [Gathering Facts] **********************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,746 p=3444395 u=upszot n=ansible | ok: [localhost]
+2024-06-24 18:08:07,775 p=3444395 u=upszot n=ansible | TASK [include_role : 2do_parcial] ***********************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,805 p=3444395 u=upszot n=ansible | TASK [2do_parcial : debug] ******************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,817 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2024-06-24 18:08:07,836 p=3444395 u=upszot n=ansible | TASK [Otra tarea] ***************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,851 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | PLAY RECAP **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:03:16,154 p=12078 u=Mach n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the
+implicit localhost does not match 'all'
+
+2026-06-22 22:03:16,513 p=12078 u=Mach n=ansible | PLAY [all] *************************************************************************
+2026-06-22 22:03:16,514 p=12078 u=Mach n=ansible | skipping: no hosts matched
+2026-06-22 22:03:16,514 p=12078 u=Mach n=ansible | PLAY RECAP *************************************************************************
+2026-06-22 22:05:35,343 p=12086 u=Mach n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the
+implicit localhost does not match 'all'
+
+2026-06-22 22:05:35,538 p=12086 u=Mach n=ansible | PLAY [all] *************************************************************************
+2026-06-22 22:05:35,538 p=12086 u=Mach n=ansible | skipping: no hosts matched
+2026-06-22 22:05:35,538 p=12086 u=Mach n=ansible | PLAY RECAP *************************************************************************
+2026-06-22 22:05:56,347 p=12088 u=Mach n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found
+localhost was 127.0.0.1
+
+2026-06-22 22:05:56,533 p=12088 u=Mach n=ansible | PLAY [all] *************************************************************************
+2026-06-22 22:05:56,554 p=12088 u=Mach n=ansible | TASK [Gathering Facts] *************************************************************
+2026-06-22 22:05:56,691 p=12088 u=Mach n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nMach@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 22:05:58,265 p=12088 u=Mach n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 22:05:58,265 p=12088 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:05:58,278 p=12088 u=Mach n=ansible | TASK [include_role : 2do_parcial] **************************************************
+2026-06-22 22:05:58,322 p=12088 u=Mach n=ansible | included: 2do_parcial for localhost
+2026-06-22 22:05:58,330 p=12088 u=Mach n=ansible | TASK [2do_parcial : Crear estructura de directorios] *******************************
+2026-06-22 22:05:58,778 p=12088 u=Mach n=ansible | changed: [localhost] => (item=/tmp/2do_parcial/alumno)
+2026-06-22 22:05:59,024 p=12088 u=Mach n=ansible | changed: [localhost] => (item=/tmp/2do_parcial/equipo)
+2026-06-22 22:05:59,048 p=12088 u=Mach n=ansible | TASK [2do_parcial : Generar datos_alumno.txt] **************************************
+2026-06-22 22:05:59,929 p=12088 u=Mach n=ansible | changed: [localhost]
+2026-06-22 22:05:59,940 p=12088 u=Mach n=ansible | TASK [2do_parcial : Generar datos_equipo.txt] **************************************
+2026-06-22 22:06:00,447 p=12088 u=Mach n=ansible | changed: [localhost]
+2026-06-22 22:06:00,457 p=12088 u=Mach n=ansible | TASK [2do_parcial : Configurar sudoers para 2PSupervisores] ************************
+2026-06-22 22:06:00,981 p=12088 u=Mach n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: PermissionError: [Errno 13] Permission denied: b'/etc/sudoers'
+2026-06-22 22:06:00,982 p=12088 u=Mach n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "module_stderr": "Traceback (most recent call last):\n  File \"/home/Mach/.ansible/tmp/ansible-tmp-1782165960.4789815-12315-150384691725605/AnsiballZ_lineinfile.py\", line 107, in <module>\n    _ansiballz_main()\n  File \"/home/Mach/.ansible/tmp/ansible-tmp-1782165960.4789815-12315-150384691725605/AnsiballZ_lineinfile.py\", line 99, in _ansiballz_main\n    invoke_module(zipped_mod, temp_path, ANSIBALLZ_PARAMS)\n  File \"/home/Mach/.ansible/tmp/ansible-tmp-1782165960.4789815-12315-150384691725605/AnsiballZ_lineinfile.py\", line 47, in invoke_module\n    runpy.run_module(mod_name='ansible.modules.lineinfile', init_globals=dict(_module_fqn='ansible.modules.lineinfile', _modlib_path=modlib_path),\n  File \"/usr/lib/python3.10/runpy.py\", line 224, in run_module\n    return _run_module_code(code, init_globals, run_name, mod_spec)\n  File \"/usr/lib/python3.10/runpy.py\", line 96, in _run_module_code\n    _run_code(code, mod_globals, init_globals,\n  File \"/usr/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/tmp/ansible_lineinfile_payload_rybs0flq/ansible_lineinfile_payload.zip/ansible/modules/lineinfile.py\", line 633, in <module>\n  File \"/tmp/ansible_lineinfile_payload_rybs0flq/ansible_lineinfile_payload.zip/ansible/modules/lineinfile.py\", line 623, in main\n  File \"/tmp/ansible_lineinfile_payload_rybs0flq/ansible_lineinfile_payload.zip/ansible/modules/lineinfile.py\", line 312, in present\nPermissionError: [Errno 13] Permission denied: b'/etc/sudoers'\n", "module_stdout": "", "msg": "MODULE FAILURE\nSee stdout/stderr for the exact error", "rc": 1}
+2026-06-22 22:06:00,984 p=12088 u=Mach n=ansible | PLAY RECAP *************************************************************************
+2026-06-22 22:06:00,985 p=12088 u=Mach n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:06:00,985 p=12088 u=Mach n=ansible | localhost                  : ok=5    changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:07:44,693 p=12341 u=Mach n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was
+127.0.0.1
+
+2026-06-22 22:07:44,915 p=12341 u=Mach n=ansible | PLAY [all] **********************************************************************************
+2026-06-22 22:07:44,926 p=12341 u=Mach n=ansible | TASK [Gathering Facts] **********************************************************************
+2026-06-22 22:07:45,055 p=12341 u=Mach n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nMach@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 22:07:46,504 p=12341 u=Mach n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at
+/usr/bin/python3.10, but future installation of another Python interpreter could change the
+meaning of that path. See https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 22:07:46,505 p=12341 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:07:46,515 p=12341 u=Mach n=ansible | TASK [include_role : 2do_parcial] ***********************************************************
+2026-06-22 22:07:46,555 p=12341 u=Mach n=ansible | included: 2do_parcial for localhost
+2026-06-22 22:07:46,565 p=12341 u=Mach n=ansible | TASK [2do_parcial : Crear estructura de directorios] ****************************************
+2026-06-22 22:07:47,020 p=12341 u=Mach n=ansible | ok: [localhost] => (item=/tmp/2do_parcial/alumno)
+2026-06-22 22:07:47,272 p=12341 u=Mach n=ansible | ok: [localhost] => (item=/tmp/2do_parcial/equipo)
+2026-06-22 22:07:47,287 p=12341 u=Mach n=ansible | TASK [2do_parcial : Generar datos_alumno.txt] ***********************************************
+2026-06-22 22:07:47,979 p=12341 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:07:47,988 p=12341 u=Mach n=ansible | TASK [2do_parcial : Generar datos_equipo.txt] ***********************************************
+2026-06-22 22:07:48,495 p=12341 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:07:48,505 p=12341 u=Mach n=ansible | TASK [2do_parcial : Configurar sudoers para 2PSupervisores] *********************************
+2026-06-22 22:07:48,753 p=12341 u=Mach n=ansible | fatal: [localhost]: FAILED! => {"changed": false, "module_stderr": "sudo: a password is required\n", "module_stdout": "", "msg": "MODULE FAILURE\nSee stdout/stderr for the exact error", "rc": 1}
+2026-06-22 22:07:48,755 p=12341 u=Mach n=ansible | PLAY RECAP **********************************************************************************
+2026-06-22 22:07:48,756 p=12341 u=Mach n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:07:48,757 p=12341 u=Mach n=ansible | localhost                  : ok=5    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:11:14,533 p=12592 u=Mach n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was
+127.0.0.1
+
+2026-06-22 22:11:14,728 p=12592 u=Mach n=ansible | PLAY [all] **********************************************************************************
+2026-06-22 22:11:14,740 p=12592 u=Mach n=ansible | TASK [Gathering Facts] **********************************************************************
+2026-06-22 22:11:16,437 p=12592 u=Mach n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at
+/usr/bin/python3.10, but future installation of another Python interpreter could change the
+meaning of that path. See https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 22:11:16,438 p=12592 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:11:16,527 p=12592 u=Mach n=ansible | [WARNING]: Platform linux on host 127.0.0.1 is using the discovered Python interpreter at
+/usr/bin/python3.10, but future installation of another Python interpreter could change the
+meaning of that path. See https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 22:11:16,528 p=12592 u=Mach n=ansible | ok: [127.0.0.1]
+2026-06-22 22:11:16,539 p=12592 u=Mach n=ansible | TASK [include_role : 2do_parcial] ***********************************************************
+2026-06-22 22:11:16,599 p=12592 u=Mach n=ansible | included: 2do_parcial for 127.0.0.1, localhost
+2026-06-22 22:11:16,608 p=12592 u=Mach n=ansible | TASK [2do_parcial : Crear estructura de directorios] ****************************************
+2026-06-22 22:11:17,093 p=12592 u=Mach n=ansible | ok: [127.0.0.1] => (item=/tmp/2do_parcial/alumno)
+2026-06-22 22:11:17,113 p=12592 u=Mach n=ansible | ok: [localhost] => (item=/tmp/2do_parcial/alumno)
+2026-06-22 22:11:17,382 p=12592 u=Mach n=ansible | ok: [127.0.0.1] => (item=/tmp/2do_parcial/equipo)
+2026-06-22 22:11:17,438 p=12592 u=Mach n=ansible | ok: [localhost] => (item=/tmp/2do_parcial/equipo)
+2026-06-22 22:11:17,450 p=12592 u=Mach n=ansible | TASK [2do_parcial : Generar datos_alumno.txt] ***********************************************
+2026-06-22 22:11:18,230 p=12592 u=Mach n=ansible | ok: [127.0.0.1]
+2026-06-22 22:11:18,260 p=12592 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:11:18,273 p=12592 u=Mach n=ansible | TASK [2do_parcial : Generar datos_equipo.txt] ***********************************************
+2026-06-22 22:11:18,915 p=12592 u=Mach n=ansible | ok: [localhost]
+2026-06-22 22:11:18,938 p=12592 u=Mach n=ansible | ok: [127.0.0.1]
+2026-06-22 22:11:18,947 p=12592 u=Mach n=ansible | TASK [2do_parcial : Configurar sudoers para 2PSupervisores] *********************************
+2026-06-22 22:11:19,514 p=12592 u=Mach n=ansible | changed: [127.0.0.1]
+2026-06-22 22:11:19,516 p=12592 u=Mach n=ansible | changed: [localhost]
+2026-06-22 22:11:19,539 p=12592 u=Mach n=ansible | TASK [Otra tarea] ***************************************************************************
+2026-06-22 22:11:19,565 p=12592 u=Mach n=ansible | ok: [127.0.0.1] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 22:11:19,581 p=12592 u=Mach n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 22:11:19,584 p=12592 u=Mach n=ansible | PLAY RECAP **********************************************************************************
+2026-06-22 22:11:19,585 p=12592 u=Mach n=ansible | 127.0.0.1                  : ok=7    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 22:11:19,586 p=12592 u=Mach n=ansible | localhost                  : ok=7    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
